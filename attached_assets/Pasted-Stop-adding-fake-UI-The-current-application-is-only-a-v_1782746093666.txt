@@ -1,0 +1,239 @@
+Stop adding fake UI.
+
+The current application is only a visual mockup.
+
+I do NOT want a prototype anymore.
+
+I want a REAL working web application.
+
+Every visible control must have actual functionality.
+
+=========================
+REMOVE
+=========================
+
+Remove everything that is fake.
+
+Remove placeholder controls.
+
+Remove decorative panels.
+
+Remove any UI that has no functionality.
+
+=========================
+3D ENGINE
+=========================
+
+Replace the center image with a real 3D viewport.
+
+Use Three.js + React Three Fiber.
+
+The viewport must support:
+
+- Orbit controls
+- Rotate
+- Pan
+- Zoom
+- Camera reset
+- Perspective camera
+- Orthographic camera
+
+The car must be a real GLB/GLTF model.
+
+Not an image.
+
+=========================
+OBJECT SELECTION
+=========================
+
+Clicking any part of the car selects it.
+
+Selectable parts include:
+
+Body
+
+Doors
+
+Hood
+
+Roof
+
+Spoiler
+
+Mirrors
+
+Glass
+
+Headlights
+
+Taillights
+
+Rims
+
+Brake Calipers
+
+Seats
+
+Dashboard
+
+Steering Wheel
+
+Exhaust
+
+Each selected object becomes highlighted.
+
+=========================
+TRANSFORM TOOLS
+=========================
+
+Move
+
+Rotate
+
+Scale
+
+must actually modify the selected object.
+
+Display transform gizmos.
+
+Exactly like Blender.
+
+=========================
+SCENE COLLECTION
+=========================
+
+The hierarchy must be connected to the real scene.
+
+Clicking an item selects that object.
+
+Visibility eye icon hides the mesh.
+
+Lock icon prevents editing.
+
+=========================
+MATERIAL EDITOR
+=========================
+
+Changing sliders must instantly update the material.
+
+Support:
+
+Base Color
+
+Metallic
+
+Roughness
+
+Clear Coat
+
+Emission
+
+Opacity
+
+Normal Map
+
+Reflection
+
+Carbon Fiber
+
+Glass
+
+Leather
+
+Rubber
+
+=========================
+AI FEATURES
+=========================
+
+The AI buttons must work.
+
+Generate Body
+
+Generate Wheels
+
+Generate Interior
+
+Generate Headlights
+
+Generate Spoiler
+
+Generate Diffuser
+
+Generate Paint
+
+Each button calls an AI endpoint.
+
+The returned mesh replaces the current part.
+
+=========================
+IMPORT / EXPORT
+=========================
+
+Support:
+
+GLB
+
+GLTF
+
+OBJ
+
+FBX
+
+STL
+
+Export the edited model.
+
+=========================
+UNDO
+=========================
+
+Undo
+
+Redo
+
+History
+
+must work.
+
+=========================
+TIMELINE
+=========================
+
+Remove the fake animation timeline if it has no functionality.
+
+If animation is not implemented yet, replace it with:
+
+Asset Browser
+
+Reference Images
+
+Blueprint Manager
+
+AI History
+
+=========================
+PERFORMANCE
+=========================
+
+Use real Three.js rendering.
+
+No images.
+
+No fake previews.
+
+Everything must be interactive.
+
+=========================
+GOAL
+=========================
+
+Build an actual browser-based automotive 3D editor.
+
+Not a Blender clone.
+
+Not a dashboard.
+
+Not a static prototype.
+
+Every button must either work or be removed.

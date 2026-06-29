@@ -1,0 +1,517 @@
+You are a Senior UI/UX Designer and Frontend Engineer specialized in professional creative software like Blender, Unreal Engine 5, Autodesk Alias, Adobe Substance 3D Painter and DaVinci Resolve.
+
+Your task is to recreate the exact feeling, layout, spacing and professionalism of Blender's interface while building a completely original web application called "REPs".
+
+This is NOT a landing page.
+This is NOT a dashboard.
+This is NOT a SaaS website.
+
+It must feel like a real desktop application running inside the browser.
+
+The software is an AI-powered professional automotive design platform.
+
+====================================================
+DESIGN GOAL
+====================================================
+
+The user should instantly think:
+
+"This looks like Blender but made specifically for professional car designers."
+
+Every pixel must feel premium.
+
+No rounded colorful cards.
+No dashboard widgets.
+No modern SaaS style.
+
+Everything should look industrial, technical and professional.
+
+Dark theme only.
+
+====================================================
+WINDOW STRUCTURE
+====================================================
+
+The application fills the entire browser.
+
+No margins.
+
+No white background.
+
+The interface is divided exactly like Blender.
+
+-----------------------------------
+TOP BAR
+-----------------------------------
+
+Height: around 36px.
+
+Background:
+#1d1d1d
+
+Contains:
+
+Left:
+REPs Logo
+(File attached logo)
+
+Next:
+
+File
+Edit
+View
+Render
+Window
+Help
+
+Exactly like Blender.
+
+Center:
+
+Workspace Tabs
+
+Layout
+Modeling
+Sculpting
+Materials
+Lighting
+Rendering
+AI Generate
+AI Refine
+
+Each tab behaves exactly like Blender.
+
+Right:
+
+Scene selector
+
+Project selector
+
+User profile
+
+Settings
+
+Notifications
+
+Nothing oversized.
+
+Everything compact.
+
+====================================================
+SECOND TOOLBAR
+====================================================
+
+Another horizontal toolbar below.
+
+Contains:
+
+Selection Mode
+
+Move
+
+Rotate
+
+Scale
+
+Pivot
+
+Snapping
+
+Transform Orientation
+
+Camera View
+
+Viewport Controls
+
+Undo
+
+Redo
+
+Exactly like Blender.
+
+Compact.
+
+====================================================
+LEFT TOOLBAR
+====================================================
+
+Vertical icons only.
+
+Dark background.
+
+Icons:
+
+Select
+
+Move
+
+Rotate
+
+Scale
+
+Extrude
+
+Knife
+
+Curve
+
+Mirror
+
+Subdivision
+
+AI Sketch
+
+AI Surface
+
+AI Mesh
+
+AI Blueprint
+
+Paint
+
+Measure
+
+No text.
+
+Only icons.
+
+Exactly Blender style.
+
+====================================================
+CENTER VIEWPORT
+====================================================
+
+Largest area.
+
+Around 70% of interface.
+
+No background image.
+
+Instead:
+
+Professional grey studio.
+
+Floor:
+
+Dark grey.
+
+Very subtle grid.
+
+Exactly like Blender viewport.
+
+Background:
+
+Smooth gradient
+
+Dark grey
+
+No HDRI visible.
+
+No walls.
+
+Only endless studio.
+
+A realistic sports car is placed in center.
+
+Professional lighting.
+
+Photorealistic.
+
+====================================================
+VIEWPORT GIZMO
+====================================================
+
+Top right.
+
+XYZ axis.
+
+Exactly Blender.
+
+Navigation controls.
+
+====================================================
+RIGHT SIDE
+====================================================
+
+Split into two panels.
+
+-----------------------------------
+
+Scene Collection
+
+Contains
+
+Car Body
+
+Doors
+
+Hood
+
+Lights
+
+Windows
+
+Interior
+
+Seats
+
+Engine
+
+Wheels
+
+Spoiler
+
+Mirrors
+
+AI Layers
+
+Blueprint
+
+Reference Images
+
+Each has visibility toggle.
+
+Exactly Blender hierarchy.
+
+-----------------------------------
+
+Properties Panel
+
+Tabbed vertically.
+
+Icons only.
+
+Object
+
+Modifiers
+
+Materials
+
+Textures
+
+Lighting
+
+Physics
+
+Animation
+
+AI Assistant
+
+Render
+
+Export
+
+====================================================
+MATERIAL EDITOR
+====================================================
+
+Professional controls.
+
+Car Paint
+
+Metallic
+
+Roughness
+
+Clear Coat
+
+Flakes
+
+Reflection
+
+Carbon Fiber
+
+Chrome
+
+Glass
+
+Rubber
+
+Leather
+
+Alcantara
+
+====================================================
+BOTTOM TIMELINE
+====================================================
+
+Exactly Blender.
+
+Dark.
+
+Frames.
+
+Playback.
+
+Markers.
+
+Keyframes.
+
+Animation controls.
+
+====================================================
+AI FEATURES
+====================================================
+
+Unlike Blender, REPs includes AI.
+
+A collapsible AI Assistant panel.
+
+Prompt textbox:
+
+"Describe your dream car..."
+
+Buttons:
+
+Generate
+
+Refine
+
+Restyle
+
+Improve Aerodynamics
+
+Generate Rim Design
+
+Generate Interior
+
+Generate Headlights
+
+Generate Body Kit
+
+Generate Diffuser
+
+Generate Spoiler
+
+Generate Dashboard
+
+Generate Steering Wheel
+
+Generate Materials
+
+Each operation updates the model.
+
+====================================================
+COLORS
+====================================================
+
+Primary Background:
+#202124
+
+Panels:
+#2a2a2a
+
+Borders:
+#3a3a3a
+
+Text:
+#e6e6e6
+
+Secondary text:
+#a5a5a5
+
+Accent:
+#4d8dff
+
+Selection:
+#5aa0ff
+
+Never use gradients except viewport.
+
+====================================================
+TYPOGRAPHY
+====================================================
+
+Inter
+
+13px
+
+Professional.
+
+Exactly Blender proportions.
+
+====================================================
+BORDERS
+====================================================
+
+1px subtle.
+
+No shadows.
+
+Very small radius (4px max).
+
+====================================================
+SPACING
+====================================================
+
+Everything dense.
+
+Compact.
+
+Professional.
+
+No wasted space.
+
+====================================================
+INTERACTION
+====================================================
+
+Resizable panels.
+
+Draggable separators.
+
+Hover states identical to Blender.
+
+Keyboard shortcuts.
+
+Context menus.
+
+Professional desktop application.
+
+====================================================
+STYLE REFERENCES
+====================================================
+
+Blender
+
+Autodesk Alias
+
+Substance Painter
+
+Unreal Engine
+
+DaVinci Resolve
+
+Fusion 360
+
+Never resemble:
+
+ChatGPT
+
+Midjourney
+
+Figma
+
+Canva
+
+Framer
+
+Any SaaS dashboard.
+
+====================================================
+QUALITY
+====================================================
+
+The result should be indistinguishable from a real professional desktop CAD software adapted for the web.
+
+Every detail must feel production-ready.
+
+No placeholders.
+
+No generic components.
+
+No dashboard cards.
+
+No marketing design.
+
+Only professional automotive design software.

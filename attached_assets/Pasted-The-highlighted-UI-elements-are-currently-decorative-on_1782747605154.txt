@@ -1,0 +1,180 @@
+The highlighted UI elements are currently decorative only. This is unacceptable.
+
+Convert every highlighted control into a fully functional feature.
+
+=========================
+TOP MENU
+=========================
+
+Make these menus work exactly like a desktop application:
+
+File
+- New Project
+- Open Project (.reps)
+- Save
+- Save As
+- Import GLB
+- Import GLTF
+- Import OBJ
+- Import FBX
+- Export GLB
+- Export GLTF
+- Export OBJ
+- Export STL
+
+Edit
+- Undo
+- Redo
+- Duplicate
+- Delete
+- Rename
+- Preferences
+
+View
+- Toggle Grid
+- Toggle Wireframe
+- Toggle X-Ray
+- Fullscreen
+- Reset Camera
+- Focus Selected
+
+Render
+- Real-time Preview
+- High Quality Preview
+- Screenshot
+- Render Image
+
+Window
+- Toggle Asset Browser
+- Toggle AI Panel
+- Toggle Scene Collection
+- Toggle Material Panel
+
+Help
+- Keyboard Shortcuts
+- Documentation
+- About
+
+=========================
+WORKSPACE TABS
+=========================
+
+Each workspace must actually switch the interface.
+
+Layout
+Modeling
+Sculpting
+Materials
+Lighting
+Rendering
+Animation
+AI Generate
+AI Refine
+Simulation
+
+Each workspace should load different tools and side panels.
+
+=========================
+LEFT TOOLBAR
+=========================
+
+Every icon must activate a real tool.
+
+Select
+Move
+Rotate
+Scale
+Measure
+Knife
+Mirror
+Subdivision
+Paint
+AI Sketch
+AI Surface
+
+Only one tool can be active at a time.
+
+=========================
+VIEWPORT
+=========================
+
+The viewport must be a real Three.js editor.
+
+Support:
+
+Orbit
+Pan
+Zoom
+Rotate
+
+Click object to select.
+
+Show transform gizmos.
+
+Dragging gizmos must move the mesh.
+
+=========================
+SCENE COLLECTION
+=========================
+
+Clicking an item selects that mesh.
+
+Eye icon hides it.
+
+Lock icon locks editing.
+
+Rename works.
+
+Delete removes it.
+
+=========================
+MATERIAL PANEL
+=========================
+
+Selecting an object loads its material.
+
+Changing sliders updates the object instantly.
+
+=========================
+ASSET BROWSER
+=========================
+
+Every asset card must work.
+
+Dragging an asset into the viewport creates that object.
+
+Support drag & drop.
+
+Double click inserts asset.
+
+=========================
+KEYBOARD SHORTCUTS
+=========================
+
+Implement:
+
+G = Move
+
+R = Rotate
+
+S = Scale
+
+Delete = Delete
+
+Ctrl + Z = Undo
+
+Ctrl + Y = Redo
+
+F = Focus Selected
+
+=========================
+REMOVE
+=========================
+
+If any button cannot perform its intended action, remove it until it is implemented.
+
+No fake UI.
+
+Every visible control must execute real code.
+
+The application should behave like a real browser-based 3D automotive editor, not a visual mockup.

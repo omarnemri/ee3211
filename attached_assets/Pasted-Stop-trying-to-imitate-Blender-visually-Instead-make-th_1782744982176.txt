@@ -1,0 +1,313 @@
+Stop trying to imitate Blender visually.
+
+Instead, make this feel like a real professional automotive CAD software.
+
+The current UI still looks like a web page pretending to be Blender.
+
+I want an application that could realistically compete with Blender, Autodesk Alias or Unreal Engine.
+
+Fix ALL of these issues:
+
+==============================
+1. VIEWPORT
+==============================
+
+The viewport is wrong.
+
+- Remove the centered portrait image.
+- The car should exist inside a real interactive 3D viewport.
+- The viewport background must be an infinite neutral grey studio.
+- Use a subtle Blender-style floor grid.
+- The car should occupy around 35-45% of the viewport instead of being zoomed in.
+- Allow plenty of empty workspace around the model.
+
+==============================
+2. PANELS
+==============================
+
+All panels feel too empty.
+
+Increase information density.
+
+Every panel should contain many more professional controls.
+
+No large empty areas.
+
+==============================
+3. SCENE COLLECTION
+==============================
+
+Expand it dramatically.
+
+Example:
+
+Car
+ ├ Body
+ │ ├ Front Bumper
+ │ ├ Rear Bumper
+ │ ├ Hood
+ │ ├ Roof
+ │ ├ Left Fender
+ │ ├ Right Fender
+ │ ├ Side Skirts
+ │ ├ Diffuser
+ │ ├ Spoiler
+ │ └ Mirrors
+
+Doors
+Wheels
+Suspension
+Brake System
+Interior
+Seats
+Dashboard
+Steering Wheel
+Displays
+Lighting
+Engine
+Exhaust
+Blueprints
+Reference Images
+AI Layers
+
+Each item should have visibility toggles.
+
+==============================
+4. PROPERTIES PANEL
+==============================
+
+The material editor looks simplistic.
+
+Replace it with a professional inspector.
+
+Include sections like:
+
+Surface
+
+Materials
+
+Paint
+
+Clear Coat
+
+Metallic
+
+Flakes
+
+Normal Map
+
+Reflection
+
+Glass
+
+Carbon Fiber
+
+Leather
+
+Rubber
+
+Lighting
+
+Environment
+
+Render Settings
+
+AI Parameters
+
+Geometry
+
+Modifiers
+
+History
+
+Transform
+
+Animation
+
+Export
+
+Every section should have professional controls.
+
+==============================
+5. TOOLBAR
+==============================
+
+The left toolbar contains random icons.
+
+Replace them with professional automotive modeling tools.
+
+Selection
+
+Move
+
+Rotate
+
+Scale
+
+Knife
+
+Bezier
+
+Surface
+
+Subdivision
+
+Mirror
+
+Symmetry
+
+Curve
+
+Loft
+
+Bridge
+
+Sculpt
+
+Measure
+
+AI Sketch
+
+AI Surface
+
+AI Blueprint
+
+AI Body Generator
+
+AI Rim Generator
+
+AI Headlights
+
+Paint
+
+Decals
+
+==============================
+6. TOP TOOLBAR
+==============================
+
+Make it much closer to a desktop application.
+
+File
+
+Edit
+
+View
+
+Render
+
+Window
+
+Help
+
+Then workspace tabs:
+
+Layout
+
+Modeling
+
+Sculpting
+
+Materials
+
+Lighting
+
+Rendering
+
+Animation
+
+AI Generate
+
+AI Refine
+
+Simulation
+
+==============================
+7. BOTTOM TIMELINE
+==============================
+
+Currently too empty.
+
+Add:
+
+Playback controls
+
+Keyframes
+
+Markers
+
+Animation channels
+
+Frame numbers
+
+Professional timeline styling.
+
+==============================
+8. COLORS
+==============================
+
+Use Blender-quality colors.
+
+Viewport:
+#2b2b2b
+
+Panels:
+#242424
+
+Borders:
+#3b3b3b
+
+Text:
+#e8e8e8
+
+Accent:
+#5b9dff
+
+No gradients.
+
+No glossy effects.
+
+==============================
+9. SPACING
+==============================
+
+Everything should feel denser.
+
+Reduce padding.
+
+Reduce oversized margins.
+
+Professional desktop software packs lots of information.
+
+==============================
+10. REMOVE WEB LOOK
+==============================
+
+Nothing should resemble:
+
+- a dashboard
+- a SaaS website
+- Figma
+- Framer
+- ChatGPT
+- Replit
+
+This must feel like a native desktop application.
+
+==============================
+11. QUALITY
+==============================
+
+Every button, separator, scrollbar, icon, border and panel should look production-ready.
+
+No placeholders.
+
+No fake controls.
+
+No oversized empty viewport.
+
+No simplistic layout.
+
+Aim for Autodesk Alias + Blender + Substance Painter quality.
+
+Make the UI indistinguishable from real professional automotive design software.
